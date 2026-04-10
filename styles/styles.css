@@ -1,0 +1,516 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif; /* You can swap this for Inter or Roboto later */
+}
+
+body {
+    background-color: #fff;
+    color: #000;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* NAV BAR */
+header {
+    padding: 20px 0;
+    background-color: #fff;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    height: 60px;
+    width: auto;
+}
+
+/* FOR LOGO UPLOAD SIZE */
+.logo-img-user {
+    height: 150px;
+    width: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    text-transform: uppercase; 
+    font-size: 0.9rem;
+}
+
+.nav-links a:hover {
+    color: #000;
+}
+
+/* BANNER */
+.hero {
+    padding: 80px 0;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    color: #444;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+/* BANNER Button */
+.cta-button {
+    background-color: #D9D9D9; 
+    border: none;
+    padding: 15px 50px;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, background-color 0.2s;
+    text-decoration: none;
+}
+
+.cta-button:hover {
+    background-color: #ccc;
+    transform: translateY(-2px);
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column-reverse; 
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* INVOICE */
+.invoice-section {
+    background-color: #f4f4f4;
+    padding: 50px 0;
+    min-height: 100vh;
+}
+
+/* Toolbar Buttons */
+.toolbar {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.tool-btn {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.tool-btn:hover {
+    background: #f9f9f9;
+    border-color: #bbb;
+}
+
+.invoice-paper {
+    background: #fff;
+    padding: 50px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border-radius: 4px;
+    border: 1px solid #eee;
+}
+
+/* FORM INPUT STYLES */
+input, textarea {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus, textarea:focus {
+    border-color: #999;
+}
+
+/* HEADER SECTION */
+.invoice-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.logo-upload-area {
+    width: 250px;
+    height: 150px;
+    background-color: #f8f8f8;
+    border: 1px dashed #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: #666;
+    border-radius: 4px;
+}
+
+.invoice-meta {
+    text-align: right;
+    width: 300px;
+}
+
+.invoice-title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.meta-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+.meta-row label {
+    font-weight: 500;
+    color: #444;
+}
+
+.meta-input {
+    width: 150px;
+    text-align: right;
+}
+
+/* ADDRESS SECTION */
+.address-section {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 40px;
+}
+
+.address-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.address-col label {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.full-width-input {
+    width: 100%;
+}
+
+.line-items {
+    margin-bottom: 40px;
+}
+
+.table-header {
+    display: flex;
+    background-color: #444;
+    color: #fff;
+    padding: 12px 10px;
+    font-weight: 600;
+    border-radius: 4px 4px 0 0;
+}
+
+.col-desc { flex: 3; }
+.col-qty { flex: 1; text-align: center; }
+.col-price { flex: 1; text-align: right; }
+
+.item-row {
+    display: flex;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.item-desc { flex: 3; }
+.item-qty { flex: 1; text-align: center; }
+.item-price { flex: 1; text-align: right; }
+
+.add-line-btn {
+    margin-top: 15px;
+    background: transparent;
+    border: 1px solid #4CAF50;
+    color: #4CAF50;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.add-line-btn:hover {
+    background: #4CAF50;
+    color: #fff;
+}
+
+/* FOOTER / SUBTOTAL */
+.invoice-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.notes-section {
+    flex: 1;
+}
+
+.notes-section textarea {
+    width: 100%;
+    height: 100px;
+    resize: none;
+}
+
+.totals-section {
+    width: 300px;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.total-row input {
+    width: 120px;
+    text-align: right;
+}
+
+.balance-due label, .balance-due input {
+    font-weight: bold;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .invoice-header, .address-section, .invoice-footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .invoice-meta, .totals-section {
+        width: 100%;
+        text-align: left;
+    }
+    
+    .meta-row, .total-row {
+        justify-content: space-between;
+    }
+}
+
+/* SIGN IN FORM */
+.banner {
+    padding: 5px 0;
+}
+
+.banner-container {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.banner-image {
+    flex: 1;
+}
+
+.banner-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.signin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 350px;
+}
+
+.full-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.signup-text {
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.signup-text a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}
+
+/* SIGN UP FORM */
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 350px;
+}
+
+.full-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.signin-text {
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.signin-text a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.signin-text a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+    .banner-container {
+        flex-direction: column-reverse; 
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* PRINT INVOICE ONLY */
+@media print {
+
+    @page {
+        size: A4;
+        margin: 5mm;
+    }
+
+    /* Remove everything */
+    body * {
+        display: none;
+    }
+
+    /* Show only invoice */
+    .invoice-section,
+    .invoice-section * {
+        display: block;
+    }
+
+    .invoice-paper {
+        display: block;
+        width: 100%;
+        margin: 0;
+        padding: 30px;
+        box-shadow: none;
+        border: none;
+    }
+
+    /* Keep layout flex where needed */
+    .invoice-header,
+    .address-section,
+    .invoice-footer,
+    .item-row,
+    .table-header {
+        display: flex;
+    }
+
+    .notes-section textarea{
+        height:70px;
+    }
+
+    input, textarea{
+        font-size:11px;
+        padding:6px;
+    }
+
+    /* Hide buttons */
+    .toolbar,
+    .add-line-btn{
+        display:none !important;
+    }
+
+    body{
+        margin:0;
+        background:white;
+    }
+}
+

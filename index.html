@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Invoice Generator</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/company-logo.png" alt="Smart Invoice Generator Logo" class="logo-img">
+                </a>
+            </div>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="sign-in.html">SIGN IN</a></li>
+                    <li><a href="#">SIGN UP</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-container">
+            
+            <div class="hero-text">
+                <h1>Create Invoices in Seconds</h1>
+                <p>Make, send, and download unlimited invoices in one click. Fast, free, and effortless!</p>
+                
+                <button id="scrollBtn" class="cta-button">Try it Free</button>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="images/invoice-banner-image.png" alt="Work desk">
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="invoice-generator-section" class="invoice-section">
+        <div class="container">
+            
+            <div class="toolbar">
+                <button class="tool-btn">🖨 Print</button>
+                <button class="tool-btn">📥 Download</button>
+            </div>
+
+            <div class="invoice-paper">
+                
+                <div class="invoice-header">
+                    <div class="logo-upload-area">
+                        <div class="upload-placeholder">
+                            <span>+ Add your logo</span>
+                            <input type="file" id="logoUpload" accept="image/*" hidden>
+                        </div>
+                    </div>
+
+                    <div class="invoice-meta">
+                        <h2 class="invoice-title">INVOICE</h2>
+                        
+                        <div class="meta-group">
+                            <div class="meta-row">
+                                <label>#</label>
+                                <input type="text" value="01" class="meta-input right-align">
+                            </div>
+                            <div class="meta-row">
+                                <label>Date:</label>
+                                <input type="date" class="meta-input">
+                            </div>
+                            <div class="meta-row">
+                                <label>Payment Due Date:</label>
+                                <input type="date" class="meta-input">
+                            </div>
+                            <div class="meta-row">
+                                <label>PO Number:</label>
+                                <input type="text" class="meta-input">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="address-section">
+                    <div class="address-col">
+                        <label>Bill To</label>
+                        <input type="text" placeholder="Who is this for?" class="full-width-input">
+                        <input type="text" placeholder="Email address (optional)" class="full-width-input">
+                        <input type="text" placeholder="Billing address" class="full-width-input">
+                    </div>
+                    <div class="address-col">
+                        <label>Ship To</label>
+                        <input type="text" placeholder="( OPTIONAL )" class="full-width-input">
+                    </div>
+                </div>
+
+                <div class="line-items">
+                    <div class="table-header">
+                        <div class="col-desc">PRODUCT / SERVICE</div>
+                        <div class="col-qty">QUANTITY</div>
+                        <div class="col-price">PRICE</div>
+                    </div>
+                    
+                    <div id="items-container">
+                        <div class="item-row">
+                            <input type="text" class="item-desc" placeholder="Description of product / service">
+                            <input type="number" class="item-qty" value="1">
+                            <input type="number" class="item-price" placeholder="$0.00">
+                        </div>
+                    </div>
+
+                    <button class="add-line-btn">+ Add Line</button>
+                </div>
+
+                <div class="invoice-footer">
+                    <div class="notes-section">
+                        <textarea placeholder="Enter terms or notes"></textarea>
+                    </div>
+                    
+                    <div class="totals-section">
+                        <div class="total-row">
+                            <label>Subtotal</label>
+                            <input type="text" readonly value="$0.00">
+                        </div>
+                        <div class="total-row">
+                            <label>Tax</label>
+                            <input type="text" placeholder="$0.00">
+                        </div>
+                        <div class="total-row">
+                            <label>Amount Paid</label>
+                            <input type="text" placeholder="$0.00">
+                        </div>
+                        <div class="total-row balance-due">
+                            <label>Balance Due</label>
+                            <input type="text" readonly value="$0.00">
+                        </div>
+                    </div>
+                </div>
+
+            </div> </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
